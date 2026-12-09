@@ -1,0 +1,7 @@
+{
+    "Name": "Home Near Work 就近居住",
+    "Description": "Whiskers move to the free home closest to their workplace (daily). Never downgrades housing tier, keeps manually assigned homes, leaves loners and snorers alone. Created using the Whiskerwood modkit https://github.com/Whiskerwood-Modding/Whiskerwood-Project",
+    "Version": "0.1",
+    "CreatedBy": "hideonkusa",
+    "EngineVersion": "5.8"
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+tools/ue_inbox/
+tools/ue_outbox/
+tools/.mcp_session
+workshop/content/
+workshop/workshop_item.json
+workshop/cover_ai.png

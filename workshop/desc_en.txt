@@ -1,0 +1,39 @@
+[h1]Home Near Work[/h1]
+Whiskers live closer to where they work and waste less time walking. The base game does not consider workplaces when it picks homes, and whiskers never move when they change jobs. This mod quietly moves them into homes closer to their workplace.
+
+[h2]How it decides[/h2]
+[list]
+[*][b]When[/b]: once after a save finishes loading, then every morning (about 20 seconds after a new day starts). You can also switch [b]Settings → Mods → Home Near Work[/b] Off and back On to run it right away.
+[*][b]Move into a free bed[/b]: if a house with a free bed is closer to the whisker's workplace (by at least 6 cubes) and is not a lower housing tier than the current home, the whisker moves there.
+[*][b]Swap homes[/b]: two whiskers swap homes only if [b]neither of them ends up farther from work[/b] and together they save at least 12 cubes. Swaps only happen between houses of the same tier.
+[*][b]Left alone[/b]: whiskers with a manually assigned home, without a job, currently at home, or with the Loner or Snorer trait are never moved, and nobody is moved into a house where a Loner or Snorer lives.
+[*][b]Guarantees[/b]: never lowers housing tier, never makes anyone's commute longer.
+[*]Distance is the straight-line distance between the house and the workplace building. 1 cube = 50 game units, so these minimums are 300 and 600 units. They are the smallest gain worth moving for, not a range limit: there is no minimum or maximum commute distance.
+[/list]
+
+[h2]My test results (game version 0.7.209.0)[/h2]
+Save with 51 whiskers and 52 houses. Distances below are in game units (50 units = 1 cube).
+[list]
+[*][b]Loaded at night[/b]: most whiskers were asleep at home, so 15 were eligible; 4 moved into closer free beds: Kord 1141 → 718, Twitch 2575 → 2266, Bramble 1891 → 1414, Squeak 2730 → 2178.
+[*][b]Next morning[/b]: 44 eligible, 6 swaps, [b]both whiskers got closer in every swap[/b]. For example Kingie ↔ Faeld: 1074 → 559 and 680 → 180; Sable ↔ Clover: 3136 → 1910 and 2283 → 2263.
+[*][b]Overnight check[/b]: before each run the mod verifies that its previous changes were not reverted by the game. All were kept (4/4, 1/1).
+[*][b]Known limit[/b]: after a job change, a whisker stays put if there is no closer free bed and no swap partner that also benefits. This is on purpose, so whiskers who already live close are never pushed away.
+[/list]
+
+[h2]Please help test[/h2]
+Every move and swap is written to:
+[code]%LOCALAPPDATA%\Whiskerwood\Saved\Logs\modlog.txt[/code]
+Lines starting with [HomeNearWork] come from this mod (move, swap, verify). Please leave a comment with those lines if you see:
+[list]
+[*]a whisker moved farther away, or getting unhappy because of a move;
+[*]a verify line where kept is lower than the total (the game reverted homes);
+[*]stutters, errors or crashes;
+[*]rules you would like to change (swap conditions, timing, …).
+[/list]
+
+[h2]Notes[/h2]
+[list]
+[*]English and Simplified Chinese; the option text follows the game language.
+[*]No game files are modified. Safe to enable or disable mid-save; when disabled, whiskers simply keep their current homes.
+[*]Created using the Whiskerwood modkit https://github.com/Whiskerwood-Modding/Whiskerwood-Project
+[/list]
