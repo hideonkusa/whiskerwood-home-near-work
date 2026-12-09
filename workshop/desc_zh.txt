@@ -35,5 +35,6 @@ mod 会把每一次搬家和互换写进日志：
 [list]
 [*]支持简体中文和英文，选项文字会跟随游戏语言切换。
 [*]不修改任何游戏文件，可以随时在存档中途启用或关闭；关闭后鼠民保持当前住所，游戏照常运行。
+[*]开源（MIT 协议）：https://github.com/hideonkusa/whiskerwood-home-near-work  欢迎提 Issue 和 Pull Request。
 [*]使用 Whiskerwood 官方 modkit 制作：https://github.com/Whiskerwood-Modding/Whiskerwood-Project
 [/list]

@@ -35,5 +35,6 @@ Lines starting with [HomeNearWork] come from this mod (move, swap, verify). Plea
 [list]
 [*]English and Simplified Chinese; the option text follows the game language.
 [*]No game files are modified. Safe to enable or disable mid-save; when disabled, whiskers simply keep their current homes.
+[*]Open source (MIT): https://github.com/hideonkusa/whiskerwood-home-near-work  Issues and pull requests are welcome.
 [*]Created using the Whiskerwood modkit https://github.com/Whiskerwood-Modding/Whiskerwood-Project
 [/list]
